@@ -1,0 +1,75 @@
+.about__summary {
+  font-size: 1.05rem;
+  max-width: 70ch;
+  margin-bottom: 2rem;
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.about__card {
+  padding: 1.5rem;
+}
+
+.about__card--wide {
+  grid-column: 1 / -1;
+}
+
+.about__card-title {
+  color: var(--accent);
+  font-size: 0.85rem;
+  margin-bottom: 0.9rem;
+}
+
+.about__card-title--spaced {
+  margin-top: 1.5rem;
+}
+
+.about__edu {
+  margin-bottom: 1rem;
+}
+
+.about__edu:last-child {
+  margin-bottom: 0;
+}
+
+.about__edu-school {
+  color: var(--text);
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.about__edu-meta {
+  font-size: 0.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.about__edu-detail {
+  font-size: 0.9rem;
+}
+
+.about__cert-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem 1.5rem;
+  list-style: disc;
+  padding-left: 1.1rem;
+}
+
+.about__cert-list li {
+  color: var(--text-dim);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 720px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__cert-list {
+    grid-template-columns: 1fr;
+  }
+}

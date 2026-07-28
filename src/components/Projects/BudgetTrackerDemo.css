@@ -1,0 +1,111 @@
+.budget-demo {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--border);
+}
+
+.budget-demo__note {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  margin-bottom: 1rem;
+}
+
+.budget-demo__form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr 1fr auto;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.budget-demo__form input,
+.budget-demo__form select {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  padding: 0.55rem 0.6rem;
+  font-size: 0.85rem;
+  width: 100%;
+}
+
+.budget-demo__form input:focus,
+.budget-demo__form select:focus {
+  border-color: var(--accent);
+}
+
+.budget-demo__error {
+  color: var(--danger);
+  font-size: 0.8rem;
+  margin-bottom: 0.75rem;
+}
+
+.budget-demo__filter {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.budget-demo__filter label {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+}
+
+.budget-demo__filter select {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  padding: 0.4rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+.budget-demo__total {
+  margin-left: auto;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+.budget-demo__table-wrap {
+  overflow-x: auto;
+}
+
+.budget-demo__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.budget-demo__table th {
+  text-align: left;
+  color: var(--text-dim);
+  font-weight: 500;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 0.5rem 0.6rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.budget-demo__table td {
+  padding: 0.6rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.budget-demo__empty {
+  text-align: center;
+  color: var(--text-dim);
+  padding: 1.5rem 0.6rem;
+}
+
+@media (max-width: 700px) {
+  .budget-demo__form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .budget-demo__form button {
+    grid-column: 1 / -1;
+  }
+}

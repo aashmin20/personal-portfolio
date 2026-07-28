@@ -1,0 +1,132 @@
+.hero {
+  min-height: 92vh;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: 2rem 3rem;
+  padding-top: 6rem;
+}
+
+.hero__terminal {
+  grid-column: 1;
+  grid-row: 1;
+  padding: 0;
+  overflow: hidden;
+  min-height: 260px;
+}
+
+.hero__terminal-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
+}
+
+.hero__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.hero__dot--red {
+  background: #f87171;
+}
+
+.hero__dot--yellow {
+  background: #fbbf24;
+}
+
+.hero__dot--green {
+  background: #34d399;
+}
+
+.hero__terminal-title {
+  margin-left: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+
+.hero__terminal-body {
+  padding: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.hero__line {
+  margin-bottom: 1.1rem;
+}
+
+.hero__prompt {
+  color: var(--text-dim);
+  margin-bottom: 0.25rem;
+}
+
+.hero__prompt-symbol {
+  color: var(--accent);
+}
+
+.hero__output {
+  color: var(--text);
+  font-size: 1.05rem;
+}
+
+.hero__cursor {
+  display: inline-block;
+  width: 8px;
+  height: 1.1rem;
+  background: var(--accent);
+  margin-left: 2px;
+  vertical-align: text-bottom;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.hero__photo-wrap {
+  grid-column: 2;
+  grid-row: 1;
+  width: 160px;
+  height: 160px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+}
+
+.hero__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__actions {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: flex;
+  gap: 1rem;
+}
+
+@media (max-width: 720px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 5rem;
+  }
+
+  .hero__photo-wrap {
+    grid-column: 1;
+    grid-row: 2;
+    width: 96px;
+    height: 96px;
+  }
+
+  .hero__actions {
+    grid-row: 3;
+    flex-wrap: wrap;
+  }
+}

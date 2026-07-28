@@ -1,0 +1,49 @@
+.projects__log {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.projects__commit {
+  padding: 1.5rem;
+  border-left: 3px solid var(--accent);
+}
+
+.projects__commit-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.projects__hash {
+  color: var(--accent-2);
+  font-size: 0.85rem;
+}
+
+.projects__name {
+  font-size: 1.15rem;
+}
+
+.projects__description {
+  margin-bottom: 1rem;
+  max-width: 65ch;
+}
+
+.projects__tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.projects__links {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.projects__no-demo {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+}
